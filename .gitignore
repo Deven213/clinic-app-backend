@@ -49,3 +49,5 @@ coverage
 # Firebase Admin service account JSON (in case anyone drops one in)
 firebase-service-account*.json
 serviceAccountKey*.json
+
+.vercel

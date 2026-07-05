@@ -13,6 +13,7 @@ import appointmentRoutes from './routes/appointments.js';
 import billingRoutes from './routes/billing.js';
 import followUpRoutes from './routes/followup.js';
 import contactRoutes from './routes/contact.js';
+import templateRoutes from './routes/templates.js';
 
 dotenv.config();
 
@@ -69,6 +70,7 @@ app.use('/api/inventory', inventoryRoutes);
 app.use('/api/appointments', appointmentRoutes);
 app.use('/api/billing', billingRoutes);
 app.use('/api/followup', followUpRoutes);
+app.use('/api/templates', templateRoutes);
 app.use('/api/contact', contactRoutes);   // public — no verifyToken
 
 // ─── 404 Handler ─────────────────────────────────────────────────────────────
