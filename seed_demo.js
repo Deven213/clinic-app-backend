@@ -48,7 +48,7 @@ const LAST = ['Sharma', 'Patel', 'Mehta', 'Iyer', 'Singh', 'Reddy', 'Nair', 'Jos
 const REASONS = ['Acidity', 'Joint pain', 'Cough & cold', 'Follow-up', 'Skin rash', 'Headache', 'Indigestion', 'Back pain', 'Fatigue', 'Constipation'];
 const BLOOD = ['A+', 'B+', 'O+', 'AB+', 'A-', 'O-'];
 const TIMINGS = ['Before food', 'After food', 'Empty stomach', 'At bedtime'];
-const ANUPANS = ['Warm water', 'Honey', 'Milk', 'Buttermilk'];
+const ANUPANS = ['Water', 'Warm water', 'Milk', 'Lukewarm water'];
 const BILL_TYPES = ['Consultation', 'Medicine'];
 const PAY_METHODS = ['Cash', 'UPI', 'Card'];
 
@@ -79,7 +79,7 @@ async function main() {
   const medNames = medsDocs.map((m) => m.medicineName).filter(Boolean);
   const disDocs = await Disease.find().select('name').limit(40).lean();
   const diagnoses = disDocs.map((d) => d.name).filter(Boolean);
-  const medFallback = ['Triphala Churna', 'Ashwagandha Churna', 'Yograj Guggulu', 'Sitopaladi Churna', 'Avipattikar Churna'];
+  const medFallback = ['Paracetamol 650mg', 'Amoxicillin 500mg', 'Pantoprazole 40mg', 'Cetirizine 10mg', 'Metformin 500mg'];
   const dxFallback = ['Amlapitta', 'Sandhivata', 'Kasa', 'Arsha', 'Vibandha'];
   const MEDS = medNames.length ? medNames : medFallback;
   const DX = diagnoses.length ? diagnoses : dxFallback;

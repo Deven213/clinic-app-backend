@@ -4,7 +4,7 @@ const inventorySchema = new mongoose.Schema(
   {
     medicineName: { type: String, required: true, trim: true },
     brand: { type: String, default: '' },
-    formulation: { type: String, default: '' }, // e.g. Churna, Tablet, Syrup
+    formulation: { type: String, default: '' }, // e.g. Tablet, Capsule, Syrup
     stockQuantity: { type: Number, required: true, min: 0, default: 0 },
     price: { type: Number, required: true, min: 0 },
     expiryDate: { type: Date },
